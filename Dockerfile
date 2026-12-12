@@ -14,4 +14,4 @@ RUN apt-get update && apt-get install -y python3-venv wget lsb-release software-
 # Install LLVM 23
 RUN wget https://apt.llvm.org/llvm.sh && chmod +x llvm.sh && sudo ./llvm.sh 23 all
 
-CMD [ "sh" ]
+SHELL ["/bin/bash", "-c"]
